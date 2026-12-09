@@ -11,8 +11,8 @@
  - I recently completed high school and looking to develop websites and apps for businesses
 
 Fun facts about me
- > My favourite OS is Windows 11
-> I made my own browser
-> I made a website for my mum's business
-> I have made a lot of python programs
-> I've learnt most of my knowledge programming from YouTube especially from YouTubers like BroCode
+ - My favourite OS is Windows 11
+ - I made my own browser
+ - I made a website for my mum's business
+ - I have made a lot of python programs
+ - I've learnt most of my knowledge programming from YouTube especially from YouTubers like BroCode
